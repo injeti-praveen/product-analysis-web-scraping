@@ -1,81 +1,85 @@
-<div align="center">
+# PRODUCT INSIGHTS THROUGH WEB SCRAPING, ANALYSIS, AND DATABASE INTEGRATION
 
-# 🛍️ Product Analysis and Web Scraping
+## Files
 
-**An end-to-end product analytics workflow: scrape, clean, analyse, visualise and store**
+- `scraper.py` - collects product data from Smartprix and creates `raw_products.csv`.
+- `processor.py` - cleans and processes the raw CSV and creates `clean_products.csv`.
+- `analyzer.py` - performs analysis, collects product review counts, creates charts, and creates `analysis_summary.txt`.
+- `db_handler.py` - creates/uses SQL Server `ProductDB`, creates the `Products` table, and inserts the first 5 products.
+- `main.py` - runs all four steps in sequence.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+## Required Python packages
 
-</div>
-
----
-
-## 📌 Overview
-
-This project collects product data from the web and turns it into business insight. It covers the full analytics workflow in Python, from scraping to cleaning to exploratory analysis, and loads the processed data into **SQL Server** for structured storage and querying.
-
-<!-- Add the website/category you scraped, e.g. "Data was scraped from <site name>" -->
-
-## 🔄 Workflow
-
-```
-Web pages ─► Requests + BeautifulSoup ─► Pandas / NumPy (clean + transform)
-         ─► EDA + charts (Matplotlib, Plotly) ─► SQL Server
+```text
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+plotly
+pyodbc
 ```
 
-1. **Scrape** product pages with `Requests` and `BeautifulSoup`
-2. **Clean and transform** with `Pandas` and `NumPy`
-3. **Analyse** price, ratings, discounts, categories, reviews and **estimated revenue**
-4. **Visualise** with `Matplotlib` and `Plotly`
-5. **Store** the processed data in **SQL Server**
-
-## 📊 Analysis and Visuals
-
-- Price by category
-- Rating distribution
-- Price vs rating
-
-<!-- Add chart screenshots to /images, then these will display -->
-![Price by category](images/price_by_category.png)
-![Rating distribution](images/rating_distribution.png)
-![Price vs rating](images/price_vs_rating.png)
-
-## 🔍 Key Insights
-
-<!-- Add 3 to 5 real findings from your analysis, for example:
-- Which category has the highest average price
-- Whether higher price relates to higher ratings
-- Which products or categories drive the most estimated revenue -->
-
-## 🛠️ Tech Stack
-
-`Python` · `Requests` · `BeautifulSoup` · `Pandas` · `NumPy` · `Matplotlib` · `Plotly` · `SQL Server`
-
-## 📁 Repository Structure
-
-```
-product-analysis-web-scraping/
-├── notebooks/        (Jupyter notebook: scraping, cleaning, EDA)
-├── data/             (raw and cleaned CSV)
-├── sql/              (table creation and queries)
-├── images/           (chart screenshots)
-├── requirements.txt
-└── README.md
-```
-
-## 🚀 How to Run
+Install them with:
 
 ```bash
-pip install requests beautifulsoup4 pandas numpy matplotlib plotly
-jupyter notebook
+pip install requests beautifulsoup4 pandas numpy matplotlib plotly pyodbc
 ```
 
-Run the notebook top to bottom, then load the cleaned data into SQL Server using the scripts in `sql/`.
+## How to execute
 
-## 👤 Author
+Open Command Prompt/Anaconda Prompt in this folder and run:
 
-**Praveen Kumar Injeti** · [LinkedIn](https://www.linkedin.com/in/injeti-praveen-3731bb2b2) · [GitHub](https://github.com/injeti-praveen) · praveeninjeti927@gmail.com
+```bash
+python main.py
+```
+
+The sequence is:
+
+1. `scraper.py`
+2. `processor.py`
+3. `analyzer.py`
+4. `db_handler.py`
+
+## Output files
+
+The scripts create:
+
+- `raw_products.csv`
+- `clean_products.csv`
+- `analysis_summary.txt`
+- `average_price_per_category.png`
+- `product_ratings_histogram.png`
+- `price_vs_rating.html`
+
+## SQL Server
+
+`db_handler.py` uses the SQL Server instance from the notebook:
+
+```text
+HP\SQLEXPRESS
+```
+
+It creates/uses the database:
+
+```text
+ProductDB
+```
+
+and the table:
+
+```text
+Products
+```
+
+If your SQL Server instance has a different name, change the `Server=` value in `db_handler.py`.
+
+## ProductDB backup
+
+The actual SQL Server `.bak` backup must be created from the SQL Server installation on the computer where `ProductDB` exists. In SQL Server Management Studio:
+
+1. Right-click `ProductDB`.
+2. Select `Tasks` -> `Back Up...`.
+3. Select backup type `Full`.
+4. Choose a destination ending in `ProductDB.bak`.
+5. Create the backup and include the resulting `.bak` file with the submission.

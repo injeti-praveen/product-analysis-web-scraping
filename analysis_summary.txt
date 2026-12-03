@@ -1,0 +1,19 @@
+PRODUCT INSIGHTS - ANALYSIS SUMMARY
+========================================
+Total products analyzed: 28
+Overall average price: Rs. 30196.79
+Overall average rating: 4.29
+Overall average discount: 0.46%
+Total estimated revenue (all products): Rs. 67,404,111.84
+
+Category breakdown:
+  - Motorola: 4 products | avg price Rs.21519.25 | median rating 4.22 | est. revenue Rs.5,563,163.00
+  - OnePlus: 2 products | avg price Rs.26499.00 | median rating 4.55 | est. revenue Rs.4,600,821.00
+  - Other: 5 products | avg price Rs.30594.60 | median rating 4.29 | est. revenue Rs.12,513,174.00
+  - Realme: 2 products | avg price Rs.18994.50 | median rating 4.20 | est. revenue Rs.2,599,180.00
+  - Samsung: 1 products | avg price Rs.23999.00 | median rating 4.15 | est. revenue Rs.1,383,782.34
+  - Vivo: 11 products | avg price Rs.38452.45 | median rating 4.29 | est. revenue Rs.36,466,672.50
+  - Xiaomi: 3 products | avg price Rs.22832.33 | median rating 4.29 | est. revenue Rs.4,277,319.00
+
+Top revenue-generating category: Vivo
+Hot-pick products (Good/Excellent rating + above-avg reviews): 9

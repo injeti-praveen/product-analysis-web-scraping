@@ -1,0 +1,29 @@
+product_id,product_name,product_category,product_price,product_Discount,product_rating,product_url,product_Availability,price_Band,Ratings_Levels,Discounted_Prices,normalized_price,final_price,Number_of_Reviews,total_estimated_revenue,average_score,Performance
+P001,vivo s2 5g,Vivo,39999,4.0,4.2,https://www.smartprix.com/mobiles/vivo-s2-ppd1ris151r6,Available,Medium Price,Excellent,38399.04,0.5809763251623716,38399.04,102,3916702.08,2.3000000000000003,Good
+P002,samsung galaxy f70 pro 5g,Samsung,23999,7.0,4.15,https://www.smartprix.com/mobiles/samsung-galaxy-f70-pro-5g-ppd11c5r78as,Available,Low Price,Excellent,22319.07,0.245757385292269,22319.07,62,1383782.34,2.4250000000000003,Good
+P003,vivo t4 pro 5g (8gb ram + 256gb),Vivo,29999,2.0,4.2,https://www.smartprix.com/mobiles/vivo-t4-pro-5g-8gb-ram-256gb-ppd1lmfgjmnl,Available,Low Price,Excellent,29399.02,0.3714644877435575,29399.02,71,2087330.42,2.2,Good
+P004,motorola edge 70 fusion,Motorola,27720,0.0,4.4,https://www.smartprix.com/mobiles/motorola-edge-70-fusion-ppd1ktx4v2b3,Available,Low Price,Excellent,27720.0,0.3237167399958097,27720.0,56,1552320.0,2.2,Good
+P005,motorola moto g64 5g (12gb ram + 256gb),Motorola,16889,0.0,4.1,https://www.smartprix.com/mobiles/motorola-moto-g64-5g-12gb-ram-256gb-ppd1l6qmyj5w,Available,Low Price,Excellent,16889.0,0.0967944688874921,16889.0,83,1401787.0,2.05,Good
+P006,boltt ace 5g,Other,19999,0.0,4.6,https://www.smartprix.com/mobiles/boltt-ace-5g-ppd1f0bq6nh5,Available,Low Price,Excellent,19999.0,0.1619526503247433,19999.0,101,2019899.0,2.3,Excellent
+P007,realme 16x 5g,Realme,19990,0.0,4.15,https://www.smartprix.com/mobiles/realme-16x-5g-ppd1uai67blb,Available,Low Price,Excellent,19990.0,0.1617640896710664,19990.0,76,1519240.0,2.075,Good
+P008,poco x7 pro 5g,Other,23999,0.0,4.15,https://www.smartprix.com/mobiles/poco-x7-pro-ppd1b4kvjys1,Available,Low Price,Excellent,23999.0,0.245757385292269,23999.0,95,2279905.0,2.075,Good
+P009,oneplus n6x,OnePlus,18999,0.0,4.35,https://www.smartprix.com/mobiles/oneplus-n6x-ppd1np3fpcuz,Available,Low Price,Excellent,18999.0,0.1410014665828619,18999.0,99,1880901.0,2.175,Good
+P010,realme p2 pro 5g,Realme,17999,0.0,4.25,https://www.smartprix.com/mobiles/realme-p2-pro-5g-ppd1r9drsn0f,Available,Low Price,Excellent,17999.0,0.1200502828409805,17999.0,60,1079940.0,2.125,Good
+P011,motorola moto g45 5g (8gb ram + 128gb),Motorola,12269,0.0,4.15,https://www.smartprix.com/mobiles/motorola-moto-g45-5g-8gb-ram-128gb-ppd1o8zc4lqh,Available,Low Price,Excellent,12269.0,0.0,12269.0,77,944713.0,2.075,Good
+P012,vivo t5x 5g,Vivo,24999,0.0,4.1,https://www.smartprix.com/mobiles/vivo-t5x-5g-ppd1rtf1u89r,Available,Low Price,Excellent,24999.0,0.2667085690341504,24999.0,102,2549898.0,2.05,Good
+P013,motorola edge 70 5g,Motorola,29199,0.0,4.3,https://www.smartprix.com/mobiles/motorola-edge-70-5g-ppd19zprog0q,Available,Low Price,Excellent,29199.0,0.3547035407500524,29199.0,57,1664343.0,2.15,Good
+P014,xiaomi redmi 13 5g,Xiaomi,12499,0.0,4.5,https://www.smartprix.com/mobiles/xiaomi-redmi-13-5g-ppd11276w3hl,Available,Low Price,Excellent,12499.0,0.0048187722606327,12499.0,51,637449.0,2.25,Excellent
+P015,vivo v80 5g,Vivo,47999,0.0,4.65,https://www.smartprix.com/mobiles/vivo-v80-5g-ppd10gt5zsdy,Available,Medium Price,Excellent,47999.0,0.748585795097423,47999.0,90,4319910.0,2.325,Excellent
+P016,vivo v60 5g (8gb ram + 256gb),Vivo,33994,0.0,4.1,https://www.smartprix.com/mobiles/vivo-v60-5g-8gb-ram-256gb-ppd1ylt2kmqk,Available,Medium Price,Excellent,33994.0,0.4551644667923737,33994.0,109,3705346.0,2.05,Good
+P017,xiaomi redmi note 17 5g,Xiaomi,27999,0.0,4.0,https://www.smartprix.com/mobiles/xiaomi-redmi-note-17-5g-ppd1rsl7xz3f,Available,Low Price,Excellent,27999.0,0.3295621202597947,27999.0,65,1819935.0,2.0,Good
+P018,iqoo z11 turbo,Other,31990,0.0,4.05,https://www.smartprix.com/mobiles/iqoo-z11-turbo-ppd1771t3osi,Available,Medium Price,Excellent,31990.0,0.4131782945736434,31990.0,71,2271290.0,2.025,Good
+P019,vivo v60e (8gb ram + 256gb),Vivo,29494,0.0,4.6,https://www.smartprix.com/mobiles/vivo-v60e-256gb-ppd1izctsjte,Available,Low Price,Excellent,29494.0,0.3608841399539074,29494.0,70,2064580.0,2.3,Excellent
+P020,oneplus nord 5 5g,OnePlus,33999,0.0,4.75,https://www.smartprix.com/mobiles/oneplus-nord-5-ppd1aage1z7d,Available,Medium Price,Excellent,33999.0,0.4552692227110831,33999.0,80,2719920.0,2.375,Excellent
+P021,iqoo z11 5g,Other,39999,0.0,4.2875,https://www.smartprix.com/mobiles/iqoo-z11-ppd1zwtp4lty,Available,Medium Price,Excellent,39999.0,0.5809763251623716,39999.0,94,3759906.0,2.14375,Poor
+P022,vivo v70 fe,Vivo,41999,0.0,4.2875,https://www.smartprix.com/mobiles/vivo-v70-fe-ppd1rp9hpzz8,Available,Medium Price,Excellent,41999.0,0.6228786926461345,41999.0,86,3611914.0,2.14375,Poor
+P023,vivo v70 5g,Vivo,59999,0.0,4.2875,https://www.smartprix.com/mobiles/vivo-v70-5g-ppd1xo1y0bku,Available,Medium Price,Excellent,59999.0,1.0,59999.0,74,4439926.0,2.14375,Poor
+P024,vivo v80 5g,Vivo,47999,0.0,4.2875,https://www.smartprix.com/mobiles/vivo-v80-5g-ppd10gt5zsdy,Available,Medium Price,Excellent,47999.0,0.748585795097423,47999.0,90,4319910.0,2.14375,Poor
+P025,oppo f33 pro 5g,Other,36986,0.0,4.2875,https://www.smartprix.com/mobiles/oppo-f33-pro-5g-ppd1k6sntv7j,Available,Medium Price,Excellent,36986.0,0.517850408548083,36986.0,59,2182174.0,2.14375,Poor
+P026,xiaomi redmi note 17 5g,Xiaomi,27999,0.0,4.2875,https://www.smartprix.com/mobiles/xiaomi-redmi-note-17-5g-ppd1rsl7xz3f,Available,Low Price,Excellent,27999.0,0.3295621202597947,27999.0,65,1819935.0,2.14375,Poor
+P027,vivo t4 pro 5g (8gb ram + 256gb),Vivo,29999,0.0,4.2875,https://www.smartprix.com/mobiles/vivo-t4-pro-5g-8gb-ram-256gb-ppd1lmfgjmnl,Available,Low Price,Excellent,29999.0,0.3714644877435575,29999.0,71,2129929.0,2.14375,Poor
+P028,vivo t5 pro,Vivo,36497,0.0,4.2875,https://www.smartprix.com/mobiles/vivo-t5-pro-ppd1jr3xj863,Available,Medium Price,Excellent,36497.0,0.5076052796983029,36497.0,91,3321227.0,2.14375,Poor
